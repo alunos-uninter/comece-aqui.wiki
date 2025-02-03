@@ -1,2 +1,2 @@
 ## Recursos
-Estude inglês
+Estude outros idiomas.
